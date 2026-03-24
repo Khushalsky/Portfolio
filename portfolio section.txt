@@ -1,0 +1,53 @@
+<section id="canva">
+  <h2>Canva Design Samples</h2>
+
+  <div class="card">
+    <img src="canva1.png" alt="Canva Design 1">
+    <p>Social Media Post Design</p>
+  </div>
+
+  <div class="card">
+    <img src="canva2.png" alt="Canva Design 2">
+    <p>Promotional Banner Design</p>
+  </div>
+
+  <div class="card">
+    <img src="canva3.png" alt="Canva Design 3">
+    <p>Instagram Creative Design</p>
+  </div>
+  
+  <div class="card">
+    <img src="canva4.png" alt="Canva Design 4">
+    <p>Social Media Post Design</p>
+  </div>
+
+  <div class="card">
+    <img src="canva5.png" alt="Canva Design 5">
+    <p>Promotional Banner Design</p>
+  </div>
+
+  <div class="card">
+    <img src="canva6.png" alt="Canva Design 6">
+    <p>Instagram Creative Design</p>
+  </div>
+</section>
+
+<section id="canva">
+  <h2>Canva Design Samples</h2>
+
+  <div style="display:flex; gap:15px; flex-wrap:wrap; justify-content:center;">
+
+    <img src="canva1.png" style="width:300px; border-radius:10px;">
+    
+    <img src="canva2.png" style="width:300px; border-radius:10px;">
+    
+    <img src="canva3.png" style="width:300px; border-radius:10px;">
+	
+	<img src="canva4.png" style="width:300px; border-radius:10px;">
+	
+	<img src="canva5.png" style="width:300px; border-radius:10px;">
+	
+	<img src="canva6.png" style="width:300px; border-radius:10px;">
+
+  </div>
+</section>

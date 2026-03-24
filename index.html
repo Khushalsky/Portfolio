@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khushal Shakya | Shopify Developer Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Poppins', sans-serif; background:#f5f7fa; color:#333; }
+    header { background:#111; color:#fff; text-align:center; padding:40px 20px; }
+    header h1 { font-size:32px; }
+    header p { margin-top:10px; font-size:16px; opacity:0.8; }
+    nav { margin-top:15px; }
+    nav a { color:#fff; margin:0 10px; text-decoration:none; font-size:14px; }
+    section { max-width:1000px; margin:auto; padding:40px 20px; }
+    h2 { margin-bottom:20px; }
+    .card { background:#fff; padding:20px; margin-bottom:25px; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.08); }
+    .card img { width:100%; border-radius:10px; margin-bottom:15px; }
+    ul { padding-left:20px; margin-top:10px; }
+    .skills span { display:inline-block; background:#111; color:#fff; padding:6px 12px; margin:5px; border-radius:6px; font-size:14px; }
+    footer { background:#111; color:#fff; text-align:center; padding:20px; }
+    .btn { display:inline-block; margin-top:15px; padding:10px 15px; background:#111; color:#fff; border-radius:6px; text-decoration:none; }
+	.canva-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.canva-box {
+  width: 300px;
+  height: 300px; /* fixed box size */
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.canva-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+background: #fff;
+  /*object-fit: cover;*/ /* 🔥 key line (fixes stretch) */
+}
+  </style>
+</head>
+<body>
+
+<header style="background:#111; padding:0;">
+  <img src="banner.png" style="width:100%; display:block;">
+  
+  <nav style="text-align:center; padding:15px;">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>Shopify Developer and UI/UX Designer with practical experience in developing and optimizing e-commerce websites. Skilled in theme customization, product setup, and designing intuitive interfaces using Figma. I aim to create visually appealing and conversion-focused digital experiences.</p>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="card">
+    <img src="shopify-project.png" alt="Shopify Project">
+    <h3>Viva Style – Shopify Store</h3>
+    <p>Developed a demo e-commerce store for whole family fashion brand using Shopify.</p>
+    <ul>
+      <li>Customized Shopify theme</li>
+      <li>Created product collections and navigation</li>
+      <li>Improved UI for better user experience</li>
+      <li>Ensured mobile responsiveness</li>
+    </ul>
+    <p><b>Note:</b> This is a demo project created for learning purposes.</p>
+  </div>
+
+  <div class="card">
+    <img src="figma-project.png" alt="Figma Project">
+    <h3>Travel Booking App – UI/UX Design</h3>
+    <p>Designed a mobile travel booking application focusing on simplicity and usability.</p>
+    <ul>
+      <li>Created wireframes and user flow</li>
+      <li>Designed high-fidelity UI screens</li>
+      <li>Focused on intuitive booking experience</li>
+      <li>Applied mobile-first design principles</li>
+    </ul>
+    <p><b>Tools Used:</b> Figma</p>
+  </div>
+
+</section>
+
+<section id="canva">
+  <h2>Canva Design Samples</h2>
+
+  <div class="canva-row">
+    <div class="canva-box">
+      <img src="canva1.png">
+    </div>
+    <div class="canva-box">
+      <img src="canva2.png">
+    </div>
+    <div class="canva-box">
+      <img src="canva3.png">
+    </div>
+	<div class="canva-box">
+      <img src="canva4.png">
+    </div>
+	<div class="canva-box">
+      <img src="canva5.png">
+    </div>
+	<div class="canva-box">
+      <img src="canva6.png">
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>Shopify</span>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>Figma</span>
+    <span>Canva</span>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: khushalshakya2013@gmail.com</p>
+  <p>Phone: +91 8817446368</p>
+  <a href="Khushal_Shakya_Resume.pdf" class="btn" download>Download Resume</a>
+</section>
+
+<footer>
+  <p>© 2026 Khushal Shakya</p>
+</footer>
+
+</body>
+</html>
